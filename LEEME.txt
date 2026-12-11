@@ -1,0 +1,11 @@
+PROYECTO ESCOLAR: ALTO AL BULLYING (no al bullying)
+Autor: Maximo Dante Sandoval Delgado (3-I)
+
+INSTRUCCIONES PARA EJECUTAR:
+1. Abre una terminal o símbolo del sistema dentro de esta carpeta ("no al bullying").
+2. Instala Flask si no lo tienes:
+   pip install -r requirements.txt
+3. Inicia la aplicación:
+   python app.py
+4. Abre tu navegador y entra a:
+   http://127.0.0.1:5000
